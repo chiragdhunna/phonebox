@@ -232,9 +232,10 @@ Last updated: 2026-12-27 (PhoneBox 0.13.5).
   phone, and the answer stays in the agent's memory.
 - **Calendars of this Mac** (macOS, only for the calendars you add with Settings › Calendars › *Add a calendar of this
   Mac*): the agent builds a small reader app, `PhoneBox Calendar.app`, in `calendar-reader` next to `config.json`, and
-  macOS asks once whether PhoneBox may read your calendars. Every 10 minutes it reads the next two weeks of the calendars
-  you picked (title, times, location); nothing in your calendars is changed. The events go to your paired phones like an
-  iCal feed's; the list of your calendars is shown only on this computer's settings page.
+  macOS asks once whether PhoneBox may read your calendars. Every 10 minutes it reads upcoming events in the calendars
+  you picked (title, times, location); nothing in your calendars is changed. As with iCal feeds, the events go to your paired
+  phones for the next two weeks, or up to 31 days (plus a day for time zones) when an enabled Agenda requests a longer
+  window. The list of your calendars is shown only on this computer's settings page.
 - **Cover from your music files** (macOS, off by default; the Now playing widget's *Mac: cover from your music files*
   option): for a Spotify song without artwork, the agent searches your home folder with Spotlight (`mdfind`) for an
   audio file with the title, artist and album shown, and reads the picture embedded in its tags. When the song is read
